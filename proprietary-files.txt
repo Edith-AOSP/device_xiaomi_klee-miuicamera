@@ -1,6 +1,6 @@
 # Unpinned blobs from missi-user 16 BP2A.250605.031.A3 OS3.0.309.0.WPJMIXM release-keys
 
-product/priv-app/MiuiCamera/MiuiCamera.apk:system_ext/priv-app/MiuiCamera/MiuiCamera.apk;OVERRIDES=Aperture|30d2270b2321479bf5ed84308a3a991c60d141b3
+product/priv-app/MiuiCamera/MiuiCamera.apk:system_ext/priv-app/MiuiCamera/MiuiCamera.apk;OVERRIDES=Aperture|d190f61710dcf5e14a59d81aa755a37281163315
 system_ext/lib64/libcamera_algoup_jni.xiaomi.so
 system_ext/lib64/libcamera_mianode_jni.xiaomi.so
 system_ext/lib64/libcamera_ispinterface_jni.xiaomi.so
